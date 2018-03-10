@@ -1,0 +1,15 @@
+# Initial Presentation
+
+## Name: Matthew Perry (P12213188)
+## Role: Developer
+
+###I am responsible for the following functions:
+* Registration/Login System
+* Adding a Film/Actor/Director to the website
+* Creating User Reviews
+
+### Developer role
+Developers will be marked on the code that they submit. They should take ownership of one or more issues for the project, in order to make their contribution to the project clear. Developers should also help their fellow developers improve some of their code by pushing some modifications back into the repository. There code should interface elegantly with the parts of the system owned by other developers. Their classes should be well designed and adhere to OO principles (e.g. encapsulation, inheritance and SOLID). There code should be clean and easy to maintain, and robust: handle errors well and be easy to deploy.
+
+### Initial setup / presentation (20%)
+Every team member will have a Wiki page which defines their role on the project, explains which part of the proposed system they are working on etc. They present this to the group (“one minute madness” style). We are also shown some evidence that the team are all adding code to the project (even if it is just a little “hello world” class in the part of the project each member is responsible for).

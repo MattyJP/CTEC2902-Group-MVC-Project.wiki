@@ -3,7 +3,7 @@
 ## Name: Matthew Perry (P12213188)
 ## Role: Developer
 
-###I am responsible for the following functions:
+### I am responsible for the following functions:
 * Registration/Login System
 * Adding a Film/Actor/Director to the website
 * Creating User Reviews

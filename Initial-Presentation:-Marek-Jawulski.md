@@ -1,7 +1,7 @@
 # Initial Presentation
 ## Name: Marek Jawulski (P16227360)
 ## Role: Systems Analyst
-### In this group project I will be responsible for:**
+### In this group project I will be responsible for:
 * Supporting the team with managing different issues that might occur
 * Collaborating on written documentation within the project
 * Communicating and bouncing ideas between group members

@@ -2,10 +2,12 @@
 ## Name: Christopher Lucas (P16187512)
 ## Role: Developer
 ### I am responsible for the following functions
-* _Recommending films from pages via the genre specified._
-* _Adding a Rating Table via the Rating system._
-* _Implementing a rating system to fit with the User Reviews._
-* _Adding/editing film entries._
+*_Add League table, via Review scores._
+* _ Add functionality to filter league table by genre tags._
+*_Adding administrative users._
+* _Implementing a rating system both on User Comments and Reviews._
+*_Creating the Home Page._
+*_Creating a Page Layout_
 
 With this role I will be undertaking the above tasks along with keeping the systems analysis team updated on any changes to the system which may need the paperwork adjusted to reflect truly. Also keeping the repository neat, tidy and easily trackable with who did what and hopefully make it easier to find and correct potential coding mistakes. Following a testing procedure each time I get ready to push the code to the repository as to keep errors to a minimum. 
 ## Developer/Tester Role

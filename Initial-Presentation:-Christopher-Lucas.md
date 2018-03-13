@@ -3,6 +3,7 @@
 ## Role: Developer
 ### I am responsible for the following functions
 * _Recommending films from pages via the genre specified._
+* _Adding a Rating Table via the Rating system._
 * _Implementing a rating system to fit with the User Reviews._
 * _Adding/editing film entries._
 

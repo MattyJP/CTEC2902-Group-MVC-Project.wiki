@@ -10,7 +10,8 @@
 * Registration/Login System
 
 With this role, I will be responsible for the creation of functions for users to voice their opinions on films by creating their own reviews, providing a rating which will be aggregated into the overall score. Additionally, I am responsible for the development of the administrator's ability to add new pages dedicated to actors and directors, which displays a list of films they were involved in (which they can click each entry in order to be taken to the film's review page). For both of these functions, users will be able to comment on other user reviews for the sake of discussion within the community, and they will be able to comment on the pages for actors/directors to voice their opinions.
-I am also responsible for the improvement of the user registration and login system, giving users a degree of customisation with their accounts to encourage socialisation on the site.
+I am also responsible for the improvement of the user registration and login system, including the addition of the Administrator class. Users belonging to this class will have access to functions regular users lack.
+Since multiple issues involve additions to these functions, I am to ensure that these baseline functions are robust enough to allow easy modification.
 
 
 

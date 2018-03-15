@@ -1,6 +1,6 @@
 # **Documentation: Tasklist** 
 ***
-Not simply maintaining the GitHub repository (issues, Wikis, pull requests), system analysts must also produce documentation with which code is thoroughly documented and system logic comprehensively modelled. Presented as a tasklist whose checkboxes show tasks' completeness (checked: complete, unchecked: incomplete) and assignees (Oliver, Nicolle, Marek), this will be updated consistently during development. The tasklist's various different documentation follows:
+Not simply maintaining the GitHub repository (issues, Wikis, pull requests), system analysts must produce documentation with which code is thoroughly documented and system logic comprehensively modelled. Presented as a tasklist whose checkboxes show tasks' completeness (checked: complete, unchecked: incomplete) and assignees (Oliver, Nicolle, Marek), this will be updated consistently during development. The tasklist's various different documentation follows:
 
 ## Tasklist: 
 - [ ] Class Diagram (Oliver)

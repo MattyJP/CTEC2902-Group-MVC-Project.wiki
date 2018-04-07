@@ -7,7 +7,7 @@ Not simply maintaining the GitHub repository (issues, Wikis, pull requests), sys
 - [ ] Entity Relationship Diagram (Marek)
 - [ ] Event Table (Nicolle)
 - [ ] Screen Designs (Nicolle)
-- [ ] Sequence Diagram
+- [ ] Sequence Diagram (Oliver)
 - [ ] Use Case Descriptions (Marek)
 - [ ] Use Case Diagram (Oliver)
 

@@ -5,7 +5,7 @@ Not simply maintaining the GitHub repository (issues, Wikis, pull requests), sys
 ## Tasklist: 
 - [x] Class Diagram (Oliver)
 - [ ] Entity Relationship Diagram (Marek)
-- [ ] Event Table (Nicolle)
+- [x] Event Table (Nicolle)
 - [ ] Screen Designs (Nicolle)
 - [ ] Sequence Diagram (Oliver)
 - [ ] Use Case Descriptions (Marek)

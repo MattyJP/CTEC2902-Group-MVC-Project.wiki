@@ -3,13 +3,13 @@
 Not simply maintaining the GitHub repository (issues, Wikis, pull requests), system analysts must produce documentation with which code is thoroughly documented and system logic comprehensively modelled. Presented as a tasklist whose checkboxes show tasks' completeness (checked: complete, unchecked: incomplete) and assignees (Oliver, Nicolle, Marek), this will be updated consistently during development. The tasklist's various different documentation follows:
 
 ## Tasklist: 
-- [ ] Class Diagram (Oliver)
+- [x] Class Diagram (Oliver)
 - [ ] Entity Relationship Diagram (Marek)
 - [ ] Event Table (Nicolle)
 - [ ] Screen Designs (Nicolle)
 - [ ] Sequence Diagram (Oliver)
 - [ ] Use Case Descriptions (Marek)
-- [ ] Use Case Diagram (Oliver)
+- [x] Use Case Diagram (Oliver)
 
 UML (Unified Modelling Language) models (_Class Diagram, Entity Relationship Diagram, Sequence Diagram, Use Case Diagram)_, design illustrations (_Screen Designs, Storyboards_), et al documentation (_Event Table, Use Case Descriptions_) have been deemed suitable. Combined, diagrams, illustrations, and written documentation altogether facilitate system analysts specifying, visualising, and documenting all artifacts of the system. The architecture, logic, and overall design of the system will prove thoroughly documented, including core business logic (_classes_, _entities_), user-journey-flow (_time sequences_, _event tables_), and the graphical user interface (_storyboards_, _screen designs_).
 

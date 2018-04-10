@@ -26,9 +26,8 @@ The primary events are essentially the first encounter the user would expect to 
 * Block User
 * Update User Role
 
-* _Document links uploaded to Wiki Page: **10/04/2018**_
-* (https://imgur.com/a/VShHh)
-* (https://imgur.com/a/uXTGx)
-* (https://imgur.com/a/3lafj)
-
+* _Document uploaded to Wiki Page: **10/04/2018**_
+![](https://i.imgur.com/vLVXkhk.jpg)
+![](https://i.imgur.com/9uSV1kI.jpg)
+![](https://imgur.com/Y1M1AYv.jpg)
 Each page initially will act as a 'search engine' for that given user and as mentioned above is subject to permission for what the user can see and change.

@@ -3,7 +3,7 @@
 Not simply maintaining the GitHub repository (issues, Wikis, pull requests), system analysts must produce documentation with which code is thoroughly documented and system logic comprehensively modelled. Presented as a tasklist whose checkboxes show tasks' completeness (checked: complete, unchecked: incomplete) and assignees (Oliver, Nicolle, Marek), this will be updated consistently during development. The tasklist's various different documentation follows:
 
 ## Tasklist: 
-- [x] Class Diagram (Oliver)
+- [x] Class Diagrams (Oliver)
 - [ ] Entity Relationship Diagram (Marek)
 - [x] Event Table (Nicolle)
 - [ ] Screen Designs (Nicolle)

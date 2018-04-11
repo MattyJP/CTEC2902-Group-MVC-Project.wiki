@@ -4,11 +4,11 @@ Not simply maintaining the GitHub repository (issues, Wikis, pull requests), sys
 
 ## Tasklist: 
 - [x] Class Diagrams (Oliver)
-- [ ] Entity Relationship Diagram (Marek)
+- [x] Entity Relationship Diagram (Marek)
 - [x] Event Table (Nicolle)
-- [ ] Screen Designs (Nicolle)
+- [x] Screen Designs (Nicolle)
 - [x] Sequence Diagrams (Oliver)
-- [ ] Use Case Descriptions (Marek)
+- [x] Use Case Descriptions (Marek)
 - [x] Use Case Diagram (Oliver)
 
 UML (Unified Modelling Language) models (_Class Diagram, Entity Relationship Diagram, Sequence Diagram, Use Case Diagram)_, design illustrations (_Screen Designs, Storyboards_), et al documentation (_Event Table, Use Case Descriptions_) have been deemed suitable. Combined, diagrams, illustrations, and written documentation altogether facilitate system analysts specifying, visualising, and documenting all artifacts of the system. The architecture, logic, and overall design of the system will prove thoroughly documented, including core business logic (_classes_, _entities_), user-journey-flow (_time sequences_, _event tables_), and the graphical user interface (_storyboards_, _screen designs_).
